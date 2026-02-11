@@ -1,0 +1,29 @@
+GET http://localhost:3333
+
+###
+
+GET http://localhost:3333/products
+
+### 
+GET http://localhost:3333/products/1
+
+### 
+POST http://localhost:3333/products
+Content-Type: application/json
+
+{
+  "name": "Produto Exemplo",
+  "price": 99.99
+}
+
+### 
+PUT http://localhost:3333/products/1
+Content-Type: application/json
+
+{
+  "name": "Produto Atualizado",
+  "price": 149.99
+}
+
+### Deletar produto
+DELETE http://localhost:3333/products/1
